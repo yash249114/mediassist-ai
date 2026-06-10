@@ -1,0 +1,13 @@
+# MediAssist AI
+
+> AI-powered educational medical assistant — symptom checking, medical report and image analysis, medicine explanations, and general health Q&A. Educational use only; not medical advice.
+
+## Pages
+
+- [Dashboard](/): Overview, tools, and recent activity.
+- [Symptom Checker](/symptoms): Describe symptoms and get possible causes, severity, and care suggestions.
+- [Report Analyzer](/report): Upload a PDF or image of a medical report for a plain-language AI summary.
+- [Image Analyzer](/image): Upload a medical image (skin photo, scan screenshot) for AI visual analysis.
+- [Medicine Explainer](/medicine): Look up uses, side effects, precautions, and interactions for any medicine.
+- [Health Chat](/chat): Ask general healthcare questions and get educational answers.
+- [History](/history): Review past analyses, chats, and reports stored locally.
