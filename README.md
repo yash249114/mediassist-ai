@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="assets/banner.svg" alt="MediAssist AI" width="100%"/>
+
+</div>
+
 # 🏥 MediAssist AI
 
 An AI-powered healthcare assistant that helps users understand symptoms, medicines, medical reports, and general health questions using Google's Gemini AI.
@@ -60,6 +66,16 @@ An AI-powered healthcare assistant that helps users understand symptoms, medicin
 
 ---
 
+## 🧭 How it works
+
+```mermaid
+flowchart LR
+    U[User] --> R[Routes<br/>symptoms, medicine, report, image, chat, history]
+    R --> F[medi.functions.ts<br/>server function]
+    F --> G[Gemini 2.5 Flash Lite]
+    G --> F --> R
+```
+
 ## 🛠️ Tech Stack
 
 ### Frontend
@@ -88,7 +104,7 @@ An AI-powered healthcare assistant that helps users understand symptoms, medicin
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/yash249114/mediassist-ai.git
 cd mediassist-ai
 ```
 
@@ -146,4 +162,4 @@ Always seek guidance from qualified healthcare professionals regarding medical c
 
 ## 👨‍💻 Author
 
-Developed as an AI Healthcare Assistant project.
+Built by [Sana Yaswanth Raj Mouli](https://github.com/yash249114).
